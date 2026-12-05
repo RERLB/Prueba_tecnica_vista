@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Orden de compra</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="../Style/bootstrap/css/bootstrap.min.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="cargarOrdenesCompra()">
+                            <i class="fa-solid fa-chart-simple"></i> ordenes de compra</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="cargarUsuarios()">
+                            <i class="fa-solid fa-users me-1"></i>Formulario de usuarios</a>
+                    </li>
+<!--                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="cargarProductos()">
+                            <i class="fa-solid fa-users me-1"></i>Formulario de productos</a>
+                    </li>-->
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid">
+
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Lista Usuario</label>
+                <select id="lstUsuarios" class="form-select form-select-sm">
+                </select>
+            </div>
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Lista Productos</label>
+                <select id="lstProductos" class="form-select form-select-sm">
+                </select>
+            </div>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">cantidad</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtCantidad" type="number" class="form-control">
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Precio unitario</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtPrecioUnitario" type="number" class="form-control">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <label class="small fw-bold text-uppercase"></label>
+            <button id="btnGuardarOrdenCompra" class="btn btn-outline-success btn-sm w-100 mb-4" onclick="GuardarOrdenCompra()">
+                <i class="fa-solid"></i> Guardar datos de compra
+            </button>
+        </div> 
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-white py-3">
+            <h5 class="mb-0">ordenes de compra</h5>
+        </div>
+        <div class="card-body p-0">
+            <table id="tabla_formulario_compra" class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Id de la orden</th>
+                        <th>Nombre del usuario</th>  
+                        <th>nombre del producto</th>    
+                        <th>categoría</th>   
+                        <th>cantidad</th>   
+                        <th>Precio unitario</th>   
+                        <th>importe total</th>   
+                        <th>fecha</th>   
+                    </tr>
+                </thead>
+                <tbody id="t_formulario_compra"> </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="w-100 mb-4">
+        <span class="d-block text-muted text-uppercase small fw-bold mb-1">Total en compras</span>
+        <div class="d-flex justify-content-start align-items-center gap-2">
+            <i class="fa-solid fa-users text-primary fs-4"></i>
+            <label id="lblGranTotal" class="fs-3 fw-bold text-dark"></label>
+        </div>
+    </div>
+        <div class="w-100 mb-4">
+        <span class="d-block text-muted text-uppercase small fw-bold mb-1">Total en SmartPhones</span>
+        <div class="d-flex justify-content-start align-items-center gap-2">
+            <i class="fa-solid fa-users text-primary fs-4"></i>
+            <label id="lblTotalSmartPhones" class="fs-3 fw-bold text-dark"></label>
+        </div>
+    </div>
+
+    <script src="../Style/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts/redireccion.js"></script> 
+    <script type="module" src="../scripts/usuarios.js"></script>
+    <script type="module" src="../scripts/productos.js"></script>
+    <script type="module" src="../scripts/ordenCompra.js"></script>
+
+</html>
+

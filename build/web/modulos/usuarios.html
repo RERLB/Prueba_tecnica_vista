@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="../Style/bootstrap/css/bootstrap.min.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="cargarOrdenesCompra()">ordenes de compra</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="cargarUsuarios()"> Formulario de usuarios</a>
+                    </li>
+<!--                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="cargarProductos()">Formulario de productos</a>
+                    </li>-->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="form-field">
+
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-white py-3">
+            <h5 class="mb-0">Usuarios</h5>
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive" style="max-height: 450px; ">
+                <table id="tabla_formulario_compra" class="table table-hover">
+                    <thead class="sticky-top">
+                        <tr>
+                            <th>nombre</th>
+                            <th>Apellido Paterno</th>  
+                            <th>Apellido Materno</th>    
+                            <th>Correo</th>   
+                            <th>Fecha de registro</th>   
+                            <th>Estatus</th>   
+                        </tr>
+                    </thead>
+                    <tbody id="t_body_usuarios"> </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-fluid">
+
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase" style="display: none;">ID</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtIdUsuario" value="0" type="text" class="form-control" style="display: none;" disabled>
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Nombre</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtNombre" type="text" class="form-control">
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Apellido paterno</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtApellidoPaterno" type="text" class="form-control">
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Apellido materno</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtApellidoMaterno" type="text" class="form-control">
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Correo electrónico</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtCorreoElectronico" type="text" class="form-control">
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Fecha Registro</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtFechaRegistro" type="Date" class="form-control">
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-12 col-md-6">
+                <label class="small fw-bold text-uppercase">Estatus</label>
+                <div class="input-group input-group-sm">
+                    <input id="txtEstatus" type="text" class="form-control">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <label class="small fw-bold text-uppercase"></label>
+        <button id="btnGuardarUsuario" class="btn btn-outline-success btn-sm w-100 mb-4" onclick="guardarUsuario()">
+            <i class="fa-solid"></i> Guardar datos de usuario
+        </button>
+    </div> 
+
+    <script src="../Style/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../Style/sweetalert2/sweetalert2.all.min.js"></script>
+    <script src="../scripts/redireccion.js"></script>
+    <script type="module" src="../scripts/usuarios.js"></script>
+
+
+</html>
